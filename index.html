@@ -5,11 +5,11 @@
 <meta name="description" content="NFC + QR stand signs. Customers tap their phone and your page opens: reviews, payments, menu, location.">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2307090a%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2712%27 fill=%27%2325d366%27/%3E%3C/svg%3E">
-<meta name="theme-color" content="#07090a"><meta property="og:type" content="website"><meta property="og:title" content="NFC smart stands by Mohamed Yasser"><meta property="og:description" content="NFC + QR stand signs for shops, clinics and cafes."><meta property="og:image" content="https://mohamed-egypt7.github.io/mohamed-nfc/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="NFC smart stands by Mohamed Yasser"><meta name="twitter:description" content="NFC + QR stand signs for shops, clinics and cafes."><meta name="twitter:image" content="https://mohamed-egypt7.github.io/mohamed-nfc/og.png"><style>
+<meta name="theme-color" content="#07090a"><meta property="og:type" content="website"><meta property="og:title" content="NFC smart stands by Mohamed Yasser"><meta property="og:description" content="NFC + QR stand signs for shops, clinics and cafes."><meta property="og:image" content="https://mohamed-egypt7.github.io/mohamed-nfc/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="NFC smart stands by Mohamed Yasser"><meta name="twitter:description" content="NFC + QR stand signs for shops, clinics and cafes."><meta name="twitter:image" content="https://mohamed-egypt7.github.io/mohamed-nfc/og.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet"><style>
 :root{--g:#25d366;--bg:#07090a;--tx:#f3f5f4;--mut:#9aa5a0}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;padding-bottom:96px}
+body{background:var(--bg);color:var(--tx);font:16px/1.55 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;padding-bottom:96px}
 body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(600px 400px at 85% -5%,rgba(37,211,102,.16),transparent 70%),radial-gradient(500px 500px at -10% 40%,rgba(201,162,74,.10),transparent 70%)}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
@@ -49,7 +49,7 @@ footer{padding:30px 0;color:var(--mut);font-size:13px;text-align:center}
 .fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:22px;background:var(--g);color:#04210f;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 .fix svg{width:28px;height:28px;flex:none}.fix b{display:block;font-size:17px;line-height:1.2}.fix small{opacity:.75}
 @media(min-width:800px){.hero{grid-template-columns:1.3fr .7fr;align-items:center;gap:48px}.steps{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(3,1fr)}.fix{left:auto;right:24px;width:330px}}
-[dir=rtl] body{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Kufi Arabic",system-ui,sans-serif}[dir=rtl] h1,[dir=rtl] h2{letter-spacing:0;line-height:1.25}[dir=rtl] figcaption,[dir=rtl] .chip{direction:rtl}[dir=rtl] .fix{flex-direction:row}
+[dir=rtl] body{font-family:Cairo,"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Kufi Arabic",system-ui,sans-serif}[dir=rtl] h1,[dir=rtl] h2{letter-spacing:0;line-height:1.25}[dir=rtl] figcaption,[dir=rtl] .chip{direction:rtl}[dir=rtl] .fix{flex-direction:row}
 
 .blob{position:fixed;border-radius:50%;z-index:-1;pointer-events:none;animation:drift 12s ease-in-out infinite}
 .bl1{width:520px;height:520px;background:radial-gradient(closest-side,rgba(37,211,102,.30),transparent);top:-100px;right:-120px}
@@ -84,7 +84,25 @@ figure img{transition:transform 1.2s}
 .tapring i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--g);opacity:0;animation:ping 2.4s ease-out infinite}.tapring i:nth-child(2){animation-delay:.8s}.tapring i:nth-child(3){animation-delay:1.6s}.tapring b{width:14px;height:14px;border-radius:50%;background:var(--g);box-shadow:0 0 14px var(--g)}
 @keyframes ping{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1.4);opacity:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body>
+
+nav{position:sticky;top:0;z-index:20;margin:0 -20px;padding:12px 20px}nav:before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:rgba(7,9,10,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);z-index:-1}
+#pg{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--g),#b6ffd0);z-index:50}
+.heroart{position:relative}
+.mini{position:absolute;width:29%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;border:2px solid rgba(255,255,255,.22);box-shadow:0 18px 40px rgba(0,0,0,.55);z-index:3}
+.m1{left:-10px;top:-16px;transform:rotate(-6deg);animation:fl 5s ease-in-out infinite}
+.m2{right:-8px;top:-16px;transform:rotate(5deg);animation:fl 6s 1s ease-in-out infinite}
+@keyframes fl{50%{translate:0 -10px}}
+.perks{display:grid;gap:10px;margin:6px 0 0}
+.perks div{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);font-weight:600}
+.perks i{width:10px;height:10px;border-radius:50%;background:var(--g);box-shadow:0 0 12px var(--g);flex:none}
+.cta{position:relative;overflow:hidden}
+.cta:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sw 3.6s 2s infinite}
+@keyframes sw{to{left:130%}}
+.steps .glass{position:relative}
+.glass:hover{border-color:rgba(37,211,102,.45)}
+@media(min-width:800px){.perks{grid-template-columns:repeat(3,1fr)}.m1{left:-30px}.m2{right:-24px}}
+@media(max-width:799px){.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:22px -20px 0;padding:0 20px 14px;scrollbar-width:none}.gal::-webkit-scrollbar{display:none}.gal figure{flex:0 0 78%;scroll-snap-align:center}.hero{padding-bottom:30px}}
+</style></head><body><div id="pg"></div>
 <div class="blob bl1"></div><div class="blob bl2"></div><div class="blob bl3"></div>
 <div class="wrap">
 <nav><button id="lang" class="btn-s" type="button" aria-label="Language">العربية</button><span class="logo">Mohamed Yasser</span><a class="btn-s" href="#contact" data-k="nav">Contact</a></nav>
@@ -95,8 +113,9 @@ figure img{transition:transform 1.2s}
 <a class="cta" href="https://wa.me/201003013765?text=Hi%20Mohamed%2C%20I%20want%20to%20ask%20about%20the%20price%20of%20the%20NFC%20smart%20sign" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.300 0 .5l-.3.4-.4.5c-.1.1-.3.300-.1.6.2.300.7 1.2 1.5 1.900 1 .9 1.900 1.2 2.200 1.300.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.200.5.300.1.1.1.700-.1 1.4Z"/></svg><span data-k="cta1">Ask for the price</span></a>
 
 </div>
-<div class="herophoto"><div class="tapring"><i></i><i></i><i></i><b></b></div><img src="barber.jpg" alt="Gold and black NFC stand sign on a barber shop counter" fetchpriority="high"><div class="chip"><span data-k="chip1">Barber shop sign</span><b data-k="chip2">TAP or SCAN</b></div></div>
+<div class="heroart"><div class="herophoto"><div class="tapring"><i></i><i></i><i></i><b></b></div><img src="barber.jpg" alt="Gold and black NFC stand sign on a barber shop counter" fetchpriority="high"><div class="chip"><span data-k="chip1">Barber shop sign</span><b data-k="chip2">TAP or SCAN</b></div></div><img class="mini m1" src="dental-sign.jpg" alt="" loading="lazy"><img class="mini m2" src="follow-pay.jpg" alt="" loading="lazy"></div>
 </header>
+<div class="perks"><div class="rv"><i></i><span data-k="p1">No app to install</span></div><div class="rv"><i></i><span data-k="p2">Tap or scan the QR</span></div><div class="rv"><i></i><span data-k="p3">Reviews, payment, follow</span></div></div>
 
 <section id="how"><h2 class="rv" data-k="h2a">Simple for your customer</h2>
 <div class="steps">
@@ -110,12 +129,12 @@ figure img{transition:transform 1.2s}
 <section id="work"><h2 class="rv" data-k="h2b">Made for real shops</h2>
 
 <div class="gal">
-<figure class="rv"><img loading="lazy" src="perfume.jpg" alt="Three NFC and QR stand signs in a perfume shop: Google review, InstaPay, follow us"><figcaption data-k="c1">Perfume shop · review, pay, follow</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="dental-sign.jpg" alt="Dental clinic NFC and QR stand sign"><figcaption data-k="c2">Dental clinic · payment</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="shop-a.jpg" alt="Google review NFC stand sign in an electronics shop"><figcaption data-k="c3">Electronics shop · Google reviews</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="dental-desk.jpg" alt="NFC stand sign on a clinic reception desk"><figcaption data-k="c4">On the reception desk</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="follow-pay.jpg" alt="Black and gold Follow and Pay NFC stand sign"><figcaption data-k="c5">Follow &amp; Pay sign</figcaption></figure>
-<figure class="rv"><img loading="lazy" src="engineering.jpg" alt="Blue and white NFC payment stand sign for an engineering center"><figcaption data-k="c6">Center</figcaption></figure>
+<figure><img loading="lazy" src="perfume.jpg" alt="Three NFC and QR stand signs in a perfume shop: Google review, InstaPay, follow us"><figcaption data-k="c1">Perfume shop · review, pay, follow</figcaption></figure>
+<figure><img loading="lazy" src="dental-sign.jpg" alt="Dental clinic NFC and QR stand sign"><figcaption data-k="c2">Dental clinic · payment</figcaption></figure>
+<figure><img loading="lazy" src="shop-a.jpg" alt="Google review NFC stand sign in an electronics shop"><figcaption data-k="c3">Electronics shop · Google reviews</figcaption></figure>
+<figure><img loading="lazy" src="dental-desk.jpg" alt="NFC stand sign on a clinic reception desk"><figcaption data-k="c4">On the reception desk</figcaption></figure>
+<figure><img loading="lazy" src="follow-pay.jpg" alt="Black and gold Follow and Pay NFC stand sign"><figcaption data-k="c5">Follow &amp; Pay sign</figcaption></figure>
+<figure><img loading="lazy" src="engineering.jpg" alt="Blue and white NFC payment stand sign for an engineering center"><figcaption data-k="c6">Center</figcaption></figure>
 </div>
 </section>
 
@@ -126,7 +145,7 @@ figure img{transition:transform 1.2s}
 </div>
 <a class="fix" href="https://wa.me/201003013765?text=Hi%20Mohamed%2C%20I%20want%20to%20ask%20about%20the%20price%20of%20the%20NFC%20smart%20sign" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg><span><b data-k="f1">Ask for the price</b></span></a>
 <script>
-(function(){var AR={"h1": "<span>العميل يلمس.</span><br><em>وصفحتك تفتحله.</em>", "lead": "ستاندات NFC للمحلات والعيادات والكافيهات.", "chip1": "ستاند محل حلاقة", "chip2": "المس أو سكان", "h2a": "سهلة جداً على عميلك", "s1t": "يلمس الستاند", "s2t": "أو يسكان الـQR", "s3t": "يقيّمك أو يدفعلك أو يعمل فولو", "u1": "يقيّمك", "u2": "يدفعلك", "u3": "يعمل فولو يشوف أعمالك", "u5": "رابطك الخاص", "h2b": "شغل اتعمل لمحلات حقيقية", "c1": "محل عطور", "c2": "عيادة أسنان", "c3": "محل موبايلات", "c4": "ريسبشن العيادة", "c5": "تابعنا وادفع", "c6": "مركز", "h2c": "عايز ستاند زي ده لمحلك؟", "cta1": "اسأل عن السعر", "cta2": "كلمني على واتساب", "call": "أو كلمني على", "foot": "تنفيذ محمد ياسر", "f1": "اسأل عن السعر", "nav": "كلمني"},EN={},wa="https://wa.me/201003013765?text=";
+(function(){var AR={"h1": "<span>العميل يلمس.</span><br><em>وصفحتك تفتحله.</em>", "lead": "ستاندات NFC للمحلات والعيادات والكافيهات.", "chip1": "ستاند محل حلاقة", "chip2": "المس أو سكان", "h2a": "سهلة جداً على عميلك", "s1t": "يلمس الستاند", "s2t": "أو يسكان الـQR", "s3t": "يقيّمك أو يدفعلك أو يعمل فولو", "u1": "يقيّمك", "u2": "يدفعلك", "u3": "يعمل فولو يشوف أعمالك", "u5": "رابطك الخاص", "h2b": "شغل اتعمل لمحلات حقيقية", "c1": "محل عطور", "c2": "عيادة أسنان", "c3": "محل موبايلات", "c4": "ريسبشن العيادة", "c5": "تابعنا وادفع", "c6": "مركز", "h2c": "عايز ستاند زي ده لمحلك؟", "cta1": "اسأل عن السعر", "cta2": "كلمني على واتساب", "call": "أو كلمني على", "foot": "تنفيذ محمد ياسر", "f1": "اسأل عن السعر", "nav": "كلمني", "p1": "من غير تطبيق", "p2": "لمسة أو سكان QR", "p3": "تقييم، دفع، فولو"},EN={},wa="https://wa.me/201003013765?text=";
 var MSG={en:"Hi Mohamed, I want to ask about the price of the NFC smart sign",ar:"أهلاً يا محمد، عايز أعرف سعر ستاند الـNFC"};
 document.querySelectorAll("[data-k]").forEach(function(e){EN[e.dataset.k]=e.innerHTML});
 var btn=document.getElementById("lang");
@@ -142,4 +161,4 @@ set(s||((navigator.language||"").toLowerCase().indexOf("ar")===0?"ar":"en"));})(
 <script>(function(){var els=document.querySelectorAll(".rv");if(!("IntersectionObserver"in window)){els.forEach(function(e){e.classList.add("in")});return}
 var o=new IntersectionObserver(function(r){r.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");o.unobserve(x.target)}})},{threshold:.15});els.forEach(function(e){o.observe(e)});
 var hp=document.querySelector(".herophoto");addEventListener("scroll",function(){var y=scrollY;document.querySelectorAll(".blob").forEach(function(b,i){b.style.marginTop=(y*(.08+i*.05))+"px"})},{passive:true})})();</script>
-</body></html>
+<script>addEventListener("scroll",function(){var d=document.documentElement;document.getElementById("pg").style.width=(100*d.scrollTop/(d.scrollHeight-d.clientHeight||1))+"%"},{passive:true})</script></body></html>
