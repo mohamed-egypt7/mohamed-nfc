@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hi, I'm Mohamed</title>
+<style>
+:root{--g:#25d366}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:#05070a;color:#f3f5f4;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;overflow:hidden;display:grid;place-items:center;text-align:center;padding:20px}
+.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.55;z-index:0;animation:float 9s ease-in-out infinite}
+.b1{width:340px;height:340px;background:#25d366;top:-90px;right:-80px}
+.b2{width:300px;height:300px;background:#c9a24a;bottom:-80px;left:-70px;animation-delay:-3s}
+.b3{width:240px;height:240px;background:#2b6cff;top:40%;left:55%;opacity:.35;animation-delay:-6s}
+@keyframes float{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(-40px,50px) scale(1.18)}}
+.card{position:relative;z-index:1;max-width:440px;width:100%;padding:34px 24px;border-radius:32px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.ring{width:96px;height:96px;margin:0 auto 20px;position:relative;display:grid;place-items:center}
+.ring i{position:absolute;inset:0;border-radius:50%;border:2px solid var(--g);opacity:0;animation:ping 2.4s ease-out infinite}
+.ring i:nth-child(2){animation-delay:.8s}.ring i:nth-child(3){animation-delay:1.6s}
+@keyframes ping{0%{transform:scale(.35);opacity:.9}100%{transform:scale(1.5);opacity:0}}
+.ring b{width:46px;height:46px;border-radius:50%;background:var(--g);box-shadow:0 0 30px var(--g);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.15)}}
+.pop{opacity:0;transform:translateY(24px) scale(.96);animation:in .8s cubic-bezier(.2,.9,.3,1.2) forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}.d4{animation-delay:1.4s}.d5{animation-delay:1.8s}
+.hi{font-size:18px;color:#9aa5a0}
+h1{font-size:44px;letter-spacing:-.03em;line-height:1.05;margin:6px 0 12px;background:linear-gradient(90deg,#fff,#25d366,#fff);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:-200% 0}}
+p{color:#b6c0bb}
+.tags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:18px 0 24px}
+.tags span{padding:7px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.18);font-size:14px;background:rgba(255,255,255,.06)}
+.go{display:inline-block;padding:16px 34px;border-radius:99px;background:var(--g);color:#04210f;font-weight:800;font-size:19px;text-decoration:none;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}50%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+.go:active{transform:scale(.96)}
+#lang{position:fixed;top:14px;left:14px;z-index:5;color:inherit;font:inherit;font-size:14px;padding:8px 15px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(12px);cursor:pointer}
+[dir=rtl] h1{letter-spacing:0;line-height:1.3}
+.dots i{position:fixed;width:8px;height:8px;border-radius:50%;background:var(--g);opacity:.7;z-index:0;animation:rise2 7s linear infinite}
+@keyframes rise2{from{transform:translateY(110vh) scale(.5);opacity:0}20%{opacity:.8}to{transform:translateY(-10vh) scale(1.4);opacity:0}}
+.card{animation:tilt 8s ease-in-out infinite}@keyframes tilt{0%,100%{transform:rotate(-1deg) translateY(0)}50%{transform:rotate(1deg) translateY(-10px)}}
+.tags span{animation:wig 3s ease-in-out infinite}.tags span:nth-child(2){animation-delay:.4s}.tags span:nth-child(3){animation-delay:.8s}@keyframes wig{50%{transform:translateY(-6px) rotate(-2deg)}}
+.go{transition:transform .2s}.go:hover{transform:scale(1.08)}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}}
+</style></head><body>
+<button id="lang" type="button">العربية</button>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="dots"><i style="left:8%;animation-delay:-0s;animation-duration:7s"></i><i style="left:22%;animation-delay:-3s;animation-duration:9s"></i><i style="left:38%;animation-delay:-5s;animation-duration:6s"></i><i style="left:52%;animation-delay:-1s;animation-duration:8s"></i><i style="left:67%;animation-delay:-4s;animation-duration:10s"></i><i style="left:81%;animation-delay:-2s;animation-duration:7s"></i><i style="left:93%;animation-delay:-6s;animation-duration:9s"></i><i style="left:15%;animation-delay:-7s;animation-duration:11s"></i><i style="left:75%;animation-delay:-8s;animation-duration:6s"></i></div>
+<main class="card">
+<div class="ring pop"><i></i><i></i><i></i><b></b></div>
+<div class="hi pop d1" data-k="hi">Hi, I'm</div>
+<h1 class="pop d2" data-k="name">Mohamed Yasser</h1>
+<p class="pop d3" data-k="p">I make NFC smart signs for shops, clinics and cafes. One tap on the sign, and your customer's page opens.</p>
+<div class="tags pop d4"><span data-k="t1">NFC</span><span data-k="t2">QR</span><span data-k="t3">Smart signs</span></div>
+<div class="pop d5"><a class="go" href="./" data-k="go">Click here</a></div>
+</main>
+<script>
+(function(){var AR={hi:"أهلاً، أنا",name:"محمد ياسر",p:"باعمل ستاندات NFC للمحلات والعيادات والكافيهات. العميل يلمس الستاند بموبايله وصفحتك تفتحله على طول.",t1:"NFC",t2:"QR",t3:"ستاندات ذكية",go:"دوس هنا"},EN={};
+document.querySelectorAll("[data-k]").forEach(function(e){EN[e.dataset.k]=e.innerHTML});
+var b=document.getElementById("lang");
+function set(l){var d=l==="ar"?AR:EN;document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-k]").forEach(function(e){e.innerHTML=d[e.dataset.k]});b.textContent=l==="ar"?"English":"العربية";
+try{localStorage.setItem("lang",l)}catch(e){}}
+b.onclick=function(){set(document.documentElement.lang==="ar"?"en":"ar")};
+var s;try{s=localStorage.getItem("lang")}catch(e){}
+set(s||((navigator.language||"").toLowerCase().indexOf("ar")===0?"ar":"en"));})();
+</script></body></html>
