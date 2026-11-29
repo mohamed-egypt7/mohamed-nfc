@@ -4,7 +4,7 @@
 <title>Mohamed Yasser | NFC Smart Signs for Your Business</title>
 <meta name="description" content="NFC + QR stand signs. Customers tap their phone and your page opens: reviews, payments, menu, location.">
 <meta property="og:title" content="NFC smart signs by Mohamed Yasser">
-<meta property="og:image" content="barber.jpg">
+<meta property="og:image" content="https://mohamed-nfc.vercel.app/img/barber.jpg"><meta name="theme-color" content="#07090a"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2716%27 fill=%27%2307090a%27/%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2712%27 fill=%27%2325d366%27/%3E%3C/svg%3E">
 <style>
 :root{--g:#25d366;--bg:#07090a;--tx:#f3f5f4;--mut:#9aa5a0}
 *{box-sizing:border-box;margin:0}
@@ -18,18 +18,18 @@ nav .logo{order:2;flex:1;text-align:center}nav #lang{order:1}nav a.btn-s{order:3
 .logo{font-weight:800;letter-spacing:-.02em}
 nav .btn-s{color:inherit;font:inherit;cursor:pointer;font-size:14px;padding:9px 16px;border-radius:99px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(12px)}
 .hero{display:grid;gap:28px;padding:18px 0 40px}
-h1{font-size:clamp(40px,9vw,76px);line-height:1;letter-spacing:-.04em;font-weight:800}
+h1{font-size:clamp(36px,8.4vw,66px);line-height:1.02;letter-spacing:-.035em;font-weight:800;text-wrap:balance}
 h1 em{font-style:normal;color:var(--g)}
-.lead{color:var(--mut);font-size:18px;max-width:34em;margin-top:16px}
-.cta{display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:var(--g);color:#04210f;font-weight:700;font-size:18px;padding:16px 26px;border-radius:99px;box-shadow:0 10px 40px rgba(37,211,102,.35)}
+.lead{color:var(--mut);font-size:19px;max-width:34em;margin-top:16px}
+.cta{white-space:nowrap;display:inline-flex;align-items:center;gap:10px;margin-top:24px;background:var(--g);color:#04210f;font-weight:700;font-size:18px;padding:16px 26px;border-radius:99px;box-shadow:0 10px 40px rgba(37,211,102,.35)}
 .cta svg{width:22px;height:22px}
 .sub{display:block;margin-top:10px;color:var(--mut);font-size:14px}
 .herophoto{position:relative;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);aspect-ratio:4/5;max-height:620px;width:100%}
 .herophoto img{width:100%;height:100%;object-fit:cover;display:block}
-.chip{position:absolute;left:14px;bottom:14px;right:14px;padding:12px 16px;border-radius:18px;background:rgba(10,14,12,.55);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.16);font-size:14px;display:flex;justify-content:space-between;gap:10px}
+.herophoto{box-shadow:0 30px 80px rgba(0,0,0,.55)}.chip{position:absolute;left:14px;bottom:14px;right:14px;padding:12px 16px;border-radius:18px;background:rgba(10,14,12,.55);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.16);font-size:14px;display:flex;justify-content:space-between;gap:10px}
 .chip b{color:var(--g)}
 h2{font-size:clamp(28px,6vw,44px);letter-spacing:-.03em;line-height:1.05;margin-bottom:10px}
-section{padding:46px 0}
+section{padding:36px 0}
 .glass{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.11);border-radius:24px;backdrop-filter:blur(14px);padding:22px}
 .steps{display:grid;gap:14px;margin-top:22px}
 .steps .glass b{display:block;font-size:19px;margin-bottom:4px}
@@ -38,7 +38,7 @@ section{padding:46px 0}
 .gal{display:grid;gap:14px;margin-top:22px}
 figure{border-radius:26px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,.12);background:#111}
 figure img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
-figcaption{position:absolute;left:12px;bottom:12px;padding:8px 14px;border-radius:99px;background:rgba(10,14,12,.6);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);font-size:14px}
+figure{box-shadow:0 14px 40px rgba(0,0,0,.4)}figcaption{position:absolute;left:12px;bottom:12px;padding:8px 14px;border-radius:99px;background:rgba(10,14,12,.6);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.16);font-size:14px}
 .uses{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .uses span{padding:10px 16px;border-radius:99px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05)}
 .final{text-align:center;padding:36px 22px;border-radius:32px;background:linear-gradient(160deg,rgba(37,211,102,.18),rgba(255,255,255,.04));border:1px solid rgba(37,211,102,.35)}
@@ -48,7 +48,7 @@ figcaption{position:absolute;left:12px;bottom:12px;padding:8px 14px;border-radiu
 footer{padding:30px 0;color:var(--mut);font-size:13px;text-align:center}
 .fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:22px;background:var(--g);color:#04210f;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 .fix svg{width:28px;height:28px;flex:none}.fix b{display:block;font-size:17px;line-height:1.2}.fix small{opacity:.75}
-@media(min-width:800px){.hero{grid-template-columns:1.1fr .9fr;align-items:center}.steps{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(3,1fr)}.fix{left:auto;right:24px;width:330px}}
+@media(min-width:800px){.hero{grid-template-columns:1.3fr .7fr;align-items:center;gap:48px}.steps{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(3,1fr)}.fix{left:auto;right:24px;width:330px}}
 [dir=rtl] body{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Kufi Arabic",system-ui,sans-serif}[dir=rtl] h1,[dir=rtl] h2{letter-spacing:0;line-height:1.25}[dir=rtl] figcaption,[dir=rtl] .chip{direction:rtl}[dir=rtl] .fix{flex-direction:row}
 
 .blob{position:fixed;border-radius:50%;z-index:-1;pointer-events:none;animation:drift 12s ease-in-out infinite}
@@ -92,7 +92,7 @@ figure img{transition:transform 1.2s}
 <div>
 <h1 data-k="h1"><span>Customers tap.</span><br><em>Your page opens.</em></h1>
 <p class="lead" data-k="lead">NFC stand signs for shops, clinics and cafes.</p>
-<a class="cta" href="https://wa.me/201003013765?text=Hi%20Mohamed%2C%20I%20want%20to%20ask%20about%20the%20price%20of%20the%20NFC%20smart%20sign" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.300 0 .5l-.3.4-.4.5c-.1.1-.3.300-.1.6.2.300.7 1.2 1.5 1.900 1 .9 1.900 1.2 2.200 1.300.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.200.5.300.1.1.1.700-.1 1.4Z"/></svg><span data-k="cta1">Ask for the price on WhatsApp</span></a>
+<a class="cta" href="https://wa.me/201003013765?text=Hi%20Mohamed%2C%20I%20want%20to%20ask%20about%20the%20price%20of%20the%20NFC%20smart%20sign" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.300 0 .5l-.3.4-.4.5c-.1.1-.3.300-.1.6.2.300.7 1.2 1.5 1.900 1 .9 1.900 1.2 2.200 1.300.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.900.9c.3.1.5.200.5.300.1.1.1.700-.1 1.4Z"/></svg><span data-k="cta1">Ask for the price</span></a>
 
 </div>
 <div class="herophoto"><div class="tapring"><i></i><i></i><i></i><b></b></div><img src="barber.jpg" alt="Gold and black NFC stand sign on a barber shop counter" fetchpriority="high"><div class="chip"><span data-k="chip1">Barber shop sign</span><b data-k="chip2">TAP or SCAN</b></div></div>
@@ -126,7 +126,7 @@ figure img{transition:transform 1.2s}
 </div>
 <a class="fix" href="https://wa.me/201003013765?text=Hi%20Mohamed%2C%20I%20want%20to%20ask%20about%20the%20price%20of%20the%20NFC%20smart%20sign" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg><span><b data-k="f1">Ask for the price</b></span></a>
 <script>
-(function(){var AR={"h1": "<span>العميل يلمس.</span><br><em>وصفحتك تفتحله.</em>", "lead": "ستاندات NFC للمحلات والعيادات والكافيهات.", "chip1": "ستاند محل حلاقة", "chip2": "المس أو سكان", "h2a": "سهلة جداً على عميلك", "s1t": "يلمس الستاند", "s2t": "أو يسكان الـQR", "s3t": "يقيّمك أو يدفعلك أو يعمل فولو", "u1": "يقيّمك", "u2": "يدفعلك", "u3": "يعمل فولو يشوف أعمالك", "u5": "رابطك الخاص", "h2b": "شغل اتعمل لمحلات حقيقية", "c1": "محل عطور", "c2": "عيادة أسنان", "c3": "محل موبايلات", "c4": "ريسبشن العيادة", "c5": "تابعنا وادفع", "c6": "مركز", "h2c": "عايز ستاند زي ده لمحلك؟", "cta1": "اسأل عن السعر على واتساب", "cta2": "كلمني على واتساب", "call": "أو كلمني على", "foot": "تنفيذ محمد ياسر", "f1": "اسأل عن السعر", "nav": "كلمني"},EN={},wa="https://wa.me/201003013765?text=";
+(function(){var AR={"h1": "<span>العميل يلمس.</span><br><em>وصفحتك تفتحله.</em>", "lead": "ستاندات NFC للمحلات والعيادات والكافيهات.", "chip1": "ستاند محل حلاقة", "chip2": "المس أو سكان", "h2a": "سهلة جداً على عميلك", "s1t": "يلمس الستاند", "s2t": "أو يسكان الـQR", "s3t": "يقيّمك أو يدفعلك أو يعمل فولو", "u1": "يقيّمك", "u2": "يدفعلك", "u3": "يعمل فولو يشوف أعمالك", "u5": "رابطك الخاص", "h2b": "شغل اتعمل لمحلات حقيقية", "c1": "محل عطور", "c2": "عيادة أسنان", "c3": "محل موبايلات", "c4": "ريسبشن العيادة", "c5": "تابعنا وادفع", "c6": "مركز", "h2c": "عايز ستاند زي ده لمحلك؟", "cta1": "اسأل عن السعر", "cta2": "كلمني على واتساب", "call": "أو كلمني على", "foot": "تنفيذ محمد ياسر", "f1": "اسأل عن السعر", "nav": "كلمني"},EN={},wa="https://wa.me/201003013765?text=";
 var MSG={en:"Hi Mohamed, I want to ask about the price of the NFC smart sign",ar:"أهلاً يا محمد، عايز أعرف سعر ستاند الـNFC"};
 document.querySelectorAll("[data-k]").forEach(function(e){EN[e.dataset.k]=e.innerHTML});
 var btn=document.getElementById("lang");
