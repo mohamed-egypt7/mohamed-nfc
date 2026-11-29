@@ -132,20 +132,19 @@ h2:after{content:"";position:absolute;left:0;bottom:0;width:0;height:4px;border-
 
 /* speed pass */
 #how,#work,#contact{content-visibility:auto;contain-intrinsic-size:auto 560px}
-@keyframes beat2{50%{transform:scale(1.15)}}
-@media(max-width:799px){
-*{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
-.blob{animation:none!important;filter:none}.bl1{width:360px;height:360px}.bl2{width:320px;height:320px}.bl3{display:none}
-.glow{display:none}
-nav:before{background:rgba(7,9,10,.94)!important}.chip{background:rgba(10,14,12,.88)!important}.fix{background:#25d366}
-h1 em{animation:rise .9s .25s backwards!important}
-.hero .cta{animation:rise .9s .8s backwards!important}
-.final,.fix{animation:none!important}
-.steps .n{animation:beat2 2s ease-in-out infinite!important}
-.herophoto{box-shadow:0 12px 30px rgba(0,0,0,.5)!important}
-.rv{transform:translateY(26px)}
-.uses span,.lead,.sub{animation-duration:.5s}
-}
+
+/* benefits */
+.wgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.wc{position:relative;overflow:hidden;padding:18px 16px;border-radius:22px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));display:flex;flex-direction:column;gap:6px;transition:transform .35s,box-shadow .35s,border-color .35s,opacity .8s,transform .8s}
+.wc:hover{transform:translateY(-8px) scale(1.03);box-shadow:0 20px 50px rgba(37,211,102,.2);border-color:rgba(37,211,102,.5)}
+.wc:before{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.12),transparent);transform:skewX(-20deg);animation:sw 5s ease-in-out infinite}
+.wc:nth-child(2):before{animation-delay:.6s}.wc:nth-child(3):before{animation-delay:1.2s}.wc:nth-child(4):before{animation-delay:1.8s}.wc:nth-child(5):before{animation-delay:2.4s}.wc:nth-child(6):before{animation-delay:3s}
+.wi{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;font-size:25px;background:linear-gradient(135deg,rgba(37,211,102,.35),rgba(233,210,138,.25));box-shadow:0 0 22px rgba(37,211,102,.3);animation:hop 3s ease-in-out infinite}
+.wc:nth-child(2) .wi{animation-delay:.3s}.wc:nth-child(3) .wi{animation-delay:.6s}.wc:nth-child(4) .wi{animation-delay:.9s}.wc:nth-child(5) .wi{animation-delay:1.2s}.wc:nth-child(6) .wi{animation-delay:1.5s}
+@keyframes hop{0%,70%,100%{transform:none}80%{transform:translateY(-8px) rotate(-6deg)}90%{transform:translateY(0) rotate(4deg)}}
+.wc b{font-size:17px;line-height:1.25}.wd{color:var(--mut);font-size:14px;line-height:1.4}
+.wgrid .wc:nth-child(2n){transition-delay:.12s}
+@media(min-width:800px){.wgrid{grid-template-columns:repeat(3,1fr);gap:16px}.wc{padding:22px 20px}}
 </style></head><body><div id="pg"></div>
 <div class="glow"></div><div class="blob bl1"></div><div class="blob bl2"></div><div class="blob bl3"></div>
 <div class="wrap">
@@ -171,6 +170,8 @@ h1 em{animation:rise .9s .25s backwards!important}
 <div class="uses"><span data-k="u1">يقيّمك</span><span data-k="u2">يدفعلك</span><span data-k="u3">يعمل فولو يشوف أعمالك</span></div>
 </section>
 
+<section id="why"><h2 class="rv" data-k="h2w">ليه تاخد ستاند؟</h2><div class="wgrid"><div class="wc rv"><span class="wi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z" fill="#e9d28a" stroke="#e9d28a"/></svg></span><b data-k="w1t">مراجعات جوجل أكتر</b><span class="wd" data-k="w1d">العميل يقيّمك في ثواني.</span></div><div class="wc rv"><span class="wi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17.5" cy="9" r="2.6"/><path d="M17 14.2c2.6.1 4.5 1.9 4.5 4.8"/></svg></span><b data-k="w2t">متابعين أكتر</b><span class="wd" data-k="w2d">لمسة والعميل يعمل فولو.</span></div><div class="wc rv"><span class="wi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></svg></span><b data-k="w3t">دفع سهل</b><span class="wd" data-k="w3d">لينك الدفع بتاعك يفتح فوراً.</span></div><div class="wc rv"><span class="wi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></span><b data-k="w4t">من غير أي تطبيق</b><span class="wd" data-k="w4d">شغال على أي موبايل.</span></div><div class="wc rv"><span class="wi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5L5 13.5h6l-1 8 8-11h-6z" fill="#e9d28a" stroke="#e9d28a"/></svg></span><b data-k="w5t">لمسة واحدة أو QR</b><span class="wd" data-k="w5d">سريع على الكل.</span></div><div class="wc rv"><span class="wi"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#25d366" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 9.5l1.5-5h14l1.5 5M4.5 9.5v10h15v-10M3.5 9.5a3 3 0 0 0 5.5 1.5 3 3 0 0 0 6 0 3 3 0 0 0 5.5-1.5M10 19.5v-5h4v5"/></svg></span><b data-k="w6t">لأي شغل</b><span class="wd" data-k="w6d">محلات وعيادات وكافيهات وأكتر.</span></div></div></section>
+
 <section id="work"><h2 class="rv" data-k="h2b">شغل اتعمل لمحلات حقيقية</h2>
 
 <div class="gal">
@@ -190,7 +191,7 @@ h1 em{animation:rise .9s .25s backwards!important}
 </div>
 <a class="fix" href="https://wa.me/201003013765?text=Hi%20Mohamed%2C%20I%20want%20to%20ask%20about%20the%20price%20of%20the%20NFC%20smart%20sign" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg><span><b data-k="f1">اسأل عن السعر</b></span></a>
 <script>
-(function(){var AR={"mq":"<span>محلات</span><span>عيادات</span><span>كافيهات</span><span>صالونات</span><span>صيدليات</span><span>مراكز</span><span>محلات</span><span>عيادات</span><span>كافيهات</span><span>صالونات</span><span>صيدليات</span><span>مراكز</span>","h1": "<span>العميل يلمس.</span><br><em>وصفحتك تفتحله.</em>", "lead": "ستاندات NFC للمحلات والعيادات والكافيهات.", "chip1": "ستاند محل حلاقة", "chip2": "المس أو سكان", "h2a": "سهلة جداً على عميلك", "s1t": "يلمس الستاند", "s2t": "أو يسكان الـQR", "s3t": "يقيّمك أو يدفعلك أو يعمل فولو", "u1": "يقيّمك", "u2": "يدفعلك", "u3": "يعمل فولو يشوف أعمالك", "u5": "رابطك الخاص", "h2b": "شغل اتعمل لمحلات حقيقية", "c1": "محل عطور", "c2": "عيادة أسنان", "c3": "محل موبايلات", "c4": "ريسبشن العيادة", "c5": "تابعنا وادفع", "c6": "مركز هندسي", "h2c": "عايز ستاند زي ده لمحلك؟", "cta1": "اسأل عن السعر", "cta2": "كلمني على واتساب", "call": "أو كلمني على", "foot": "تنفيذ محمد ياسر", "f1": "اسأل عن السعر", "nav": "كلمني", "p1": "من غير تطبيق", "p2": "لمسة أو سكان QR", "p3": "تقييم، دفع، فولو"},EN={},wa="https://wa.me/201003013765?text=";
+(function(){var AR={"w1t": "مراجعات جوجل أكتر", "w1d": "العميل يقيّمك في ثواني.", "w2t": "متابعين أكتر", "w2d": "لمسة والعميل يعمل فولو.", "w3t": "دفع سهل", "w3d": "لينك الدفع بتاعك يفتح فوراً.", "w4t": "من غير أي تطبيق", "w4d": "شغال على أي موبايل.", "w5t": "لمسة واحدة أو QR", "w5d": "سريع على الكل.", "w6t": "لأي شغل", "w6d": "محلات وعيادات وكافيهات وأكتر.", "h2w": "ليه تاخد ستاند؟","mq":"<span>محلات</span><span>عيادات</span><span>كافيهات</span><span>صالونات</span><span>صيدليات</span><span>مراكز</span><span>محلات</span><span>عيادات</span><span>كافيهات</span><span>صالونات</span><span>صيدليات</span><span>مراكز</span>","h1": "<span>العميل يلمس.</span><br><em>وصفحتك تفتحله.</em>", "lead": "ستاندات NFC للمحلات والعيادات والكافيهات.", "chip1": "ستاند محل حلاقة", "chip2": "المس أو سكان", "h2a": "سهلة جداً على عميلك", "s1t": "يلمس الستاند", "s2t": "أو يسكان الـQR", "s3t": "يقيّمك أو يدفعلك أو يعمل فولو", "u1": "يقيّمك", "u2": "يدفعلك", "u3": "يعمل فولو يشوف أعمالك", "u5": "رابطك الخاص", "h2b": "شغل اتعمل لمحلات حقيقية", "c1": "محل عطور", "c2": "عيادة أسنان", "c3": "محل موبايلات", "c4": "ريسبشن العيادة", "c5": "تابعنا وادفع", "c6": "مركز هندسي", "h2c": "عايز ستاند زي ده لمحلك؟", "cta1": "اسأل عن السعر", "cta2": "كلمني على واتساب", "call": "أو كلمني على", "foot": "تنفيذ محمد ياسر", "f1": "اسأل عن السعر", "nav": "كلمني", "p1": "من غير تطبيق", "p2": "لمسة أو سكان QR", "p3": "تقييم، دفع، فولو"},EN={},wa="https://wa.me/201003013765?text=";
 var MSG={en:"Hi Mohamed, I want to ask about the price of the NFC smart sign",ar:"أهلاً يا محمد، عايز أعرف سعر ستاند الـNFC"};
 document.querySelectorAll("[data-k]").forEach(function(e){EN[e.dataset.k]=e.innerHTML});
 var btn=document.getElementById("lang");
